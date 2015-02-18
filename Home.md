@@ -1,1 +1,1 @@
-Welcome to the ExoPlayer wiki!
+[Content coming soon!]
